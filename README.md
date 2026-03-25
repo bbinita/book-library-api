@@ -10,7 +10,7 @@ A simple REST API for managing a book library, built with Django and Django REST
 ## Setup
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/bbinita/book-api.git
 cd book-api
 python -m venv venv
 venv\Scripts\activate
